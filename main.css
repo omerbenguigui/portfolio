@@ -468,3 +468,16 @@ article {
     margin-bottom: 0;
   }
 }
+
+#codebreaker, .game-tour {
+  --btn: #cfacff;
+}
+#codebreaker h3, .game-tour h1 {
+  color: var(--btn);
+}
+.light #codebreaker h3, .light .game-tour h1 {
+  color: #66389e;
+}
+.story > div p + p {
+  margin-block: 1.15em;
+}

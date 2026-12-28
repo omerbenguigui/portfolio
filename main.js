@@ -86,3 +86,12 @@ if (tour && launch) {
     history.replaceState(null, "", location.pathname + location.hash),
   );
 }
+
+// Reveal a project before following its About link if a filter hid it.
+document.querySelectorAll(".story a[href^='#']").forEach((link) => {
+  link.addEventListener("click", () => {
+    if (document.getElementById(link.hash.slice(1))?.hidden) {
+      document.querySelector('[data-filter="all"]').click();
+    }
+  });
+});
