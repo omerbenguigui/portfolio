@@ -8,7 +8,7 @@ I study Computer Science at HIT. This bilingual site brings together five projec
 
 ## Explore the projects
 
-- [CyberWatch](https://omerbenguigui.github.io/portfolio/cyberwatch.html) — investigate simulated security alerts in the [live SOC lab](https://cyberwatch-omer.impressiveoak17.chatgpt.site/).
+- [CyberWatch](https://omerbenguigui.github.io/portfolio/cyberwatch.html) — investigate simulated security alerts in the [live SOC lab](https://omerbenguigui.github.io/portfolio/lab/).
 - [Python TCP Chat](https://omerbenguigui.github.io/portfolio/chat.html) — follow concurrent clients over TLS.
 - [MiniMarket](https://omerbenguigui.github.io/portfolio/minimarket.html) — trace a sale from checkout to refund.
 - [Budget Manager](https://omerbenguigui.github.io/portfolio/budget.html) — see how retail transactions affect business finances.
